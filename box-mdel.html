@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Box Model</title>
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body{
+            justify-content: center;
+            align-items: center;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .content-box{
+            width: 200px;
+            height: 200px;
+            background-color: blue;
+            margin: 50px;
+            padding: 20px;
+            border: 5px solid rgb(3, 226, 241);
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            /* box-sizing: content-box; */
+            /* margin:auto; */
+        }
+
+        .border-box{
+            width: 200px;
+            height: 200px;
+            background-color: rgb(255, 60, 0);
+            margin: 50px;
+            padding: 20px;
+            border: 5px solid black;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            /* box-sizing: border-box; */
+            /* margin: auto; */
+        }
+    </style>
+</head>
+<body>
+
+   <div class="content-box">
+     <h1>Content Box</h1>
+   </div>
+
+
+   <div class="border-box">
+     <h1>Border Box</h1>
+   </div>
+
+
+
+
+    <h1>Box Model</h1>
+    <p>The CSS box model is a fundamental concept in web design and layout. It describes how elements on a web page are structured and how they interact with each other. The box model consists of four main components:</p>
+
+    <ul>
+        <li><strong>Content:</strong> This is the innermost part of the box where the actual content (text, images, etc.) is placed.</li>
+        <li><strong>Padding:</strong> This is the space between the content and the border. It can be used to create space around the content.</li>
+        <li><strong>Border:</strong> This is the line that surrounds the padding and content. It can be styled with different widths, colors, and styles.</li>
+        <li><strong>Margin:</strong> This is the outermost layer that creates space between the element and other elements on the page.</li>
+    </ul>
+
+    <p>Understanding the box model is crucial for designing layouts and controlling the spacing of elements on a web page. By manipulating these components, you can create visually appealing and well-structured designs.</p>
+    
+</body>
+</html>
